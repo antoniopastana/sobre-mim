@@ -10,6 +10,8 @@
   <img src="https://img.shields.io/badge/Sensoriamento%20Remoto-1565C0?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Vis%C3%A3o%20Computacional-6A1B9A?style=for-the-badge" />
   <img src="https://img.shields.io/badge/IA%20Aplicada-EF6C00?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
 </p>
 
 ---
@@ -28,10 +30,6 @@
   <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,postgres,docker,vscode" />
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
-</p>
 
 ### 📌 Projetos em destaque
 
