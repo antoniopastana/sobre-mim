@@ -15,16 +15,16 @@
 
 ### 🔭 Sobre mim
 
-- 🎓 Cursando Engenharia e Análise e Desenvolvimento de Sistemas
+- 🎓 Cursando Engenharia Cartográfica e de Agrimensura e Análise e Desenvolvimento de Sistemas
 - 🗺️ Trabalho com geoinformação, análise espacial e mapeamento
 - 🤖 Aplico IA e visão computacional a problemas ambientais e de saúde pública
-- 📍 Santarém, Pará, Brasil
+- 📍 Belém, Pará, Brasil
 - 📫 Contato: antonioleandropastana@gmail.com
 
 ### 🛠️ Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,postgres,qgis,docker,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,postgres,qgis,docker,vscode,colab" />
 </p>
 
 ### 📌 Projetos em destaque
@@ -42,7 +42,7 @@
 
 ### 🤝 Vamos conversar
 
-<p>
+<p aling="center">
   <a href="mailto:antonioleandropastana@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/antonioleandrofreitas"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
