@@ -1,16 +1,48 @@
-## Hi there 👋
+<h1 align="center">Olá, eu sou o Antonio Leandro 👋</h1>
 
-<!--
-**antoniopastana/antoniopastana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Estudante de Engenharia e de ADS • Desenvolvimento em Geoinformação 🌎
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://img.shields.io/badge/Geoprocessamento-2E7D32?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Sensoriamento%20Remoto-1565C0?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Vis%C3%A3o%20Computacional-6A1B9A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/IA%20Aplicada-EF6C00?style=for-the-badge" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔭 Sobre mim
+
+- 🎓 Cursando Engenharia e Análise e Desenvolvimento de Sistemas
+- 🗺️ Trabalho com geoinformação, análise espacial e mapeamento
+- 🤖 Aplico IA e visão computacional a problemas ambientais e de saúde pública
+- 📍 Santarém, Pará, Brasil
+- 📫 Contato: antonioleandropastana@gmail.com
+
+### 🛠️ Tecnologias
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,postgres,qgis,docker,vscode" />
+</p>
+
+### 📌 Projetos em destaque
+
+| Projeto | Descrição |
+|---|---|
+| [Trajetórias](https://zenodo.org/records/7098053) | Atuo com machine learning e Deep Learning para trajetórias tecnoprodutivas no segmento da saúde |
+
+### 📊 Estatísticas
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=antoniopastana&show_icons=true&theme=transparent&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=antoniopastana&layout=compact&theme=transparent&hide_border=true" />
+</p>
+
+### 🤝 Vamos conversar
+
+<p>
+  <a href="mailto:antonioleandropastana@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/antonioleandrofreitas"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
