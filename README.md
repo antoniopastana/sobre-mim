@@ -18,7 +18,7 @@
 
 ### 🔭 Sobre mim
 
-- 🎓 Cursando Engenharia Cartográfica e de Agrimensura e Análise e Desenvolvimento de Sistemas
+- 🎓 ![Logo da UFRA](https://upload.wikimedia.org/wikipedia/commons/a/ae/Logo_Ufra.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original)Cursando Engenharia Cartográfica e de Agrimensura e Análise e Desenvolvimento de Sistemas
 - 🗺️ Trabalho com geoinformação, análise espacial e mapeamento
 - 🤖 Aplico IA e visão computacional a problemas ambientais e de saúde pública
 - 📍 Belém, Pará, Brasil
