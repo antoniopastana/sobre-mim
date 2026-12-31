@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o Antonio Leandro 👋</h1>
 
 <p align="center">
-  Estudante de Engenharia e de ADS • Desenvolvimento em Geoinformação 🌎
+  Estudante de Engenharia Cartográfica e de Agrimensura e de ADS • Desenvolvimento em Geoinformação 🌎
 </p>
 
 <p align="center">
