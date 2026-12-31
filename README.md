@@ -20,7 +20,9 @@
 
 ### 🔭 Sobre mim
 
-- 🎓 Cursando Engenharia Cartográfica e de Agrimensura e Análise e Desenvolvimento de Sistemas
+- 🎓 Acadêmico de Engenharia Cartográfica e de Agrimensura na Universidade Federal Rural da Amazônia - UFRA
+- 🎓 Acadêmico de Análise e Desenvolvimento de Sistemas na Uniasselvi
+- 🛰️ Bolsista no Instituto Nacional de Pesquisas Espacias - INPE
 - 🗺️ Trabalho com geoinformação, análise espacial e mapeamento
 - 🤖 Aplico IA e visão computacional a problemas ambientais e de saúde pública
 - 📍 Belém, Pará, Brasil
@@ -37,7 +39,7 @@
 
 | Projeto | Descrição |
 |---|---|
-| [Trajetórias](https://zenodo.org/records/7098053) | Atuo com machine learning e Deep Learning para trajetórias tecnoprodutivas no segmento da saúde |
+| [Trajetórias](https://zenodo.org/records/7098053) | Atuo no projeto intitulado "Trajetórias", uma cooperação entre a Fiocruz e o INPE, que estuda como as trajetórias tecnoprodutivas afetam a saúde nas comunidades amazônidas. Minha contribuição no projeto é espacializar todas as variáveis que são objetos de estudos do projeto, para além disso, atuo com deep learning no segmento de visão computacional para detecção de objetos em imagens de satélite. No ramo de Machine Learning, atuo com predição do cenário epidemiológico da Amazônia com base em dados já existentes sobre as variáveis de estudo. Por fim, atuo com modelos estatísticos aplicados a estudos de saúde.  |
 
 ### 📊 Estatísticas
 
