@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o Antonio Leandro 👋</h1>
 
 <p align="center">
-  Estudante de Engenharia Cartográfica e de Agrimensura e de ADS • Desenvolvimento em Geoinformação 🌎
+  Estudante de Engenharia e de ADS • Desenvolvimento em Geoinformação 🌎
 </p>
 
 <p align="center">
@@ -12,15 +12,15 @@
   <img src="https://img.shields.io/badge/IA%20Aplicada-EF6C00?style=for-the-badge" />
   <img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" />
   <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
+  <img src="https://img.shields.io/badge/UFRA-Universidade_Federal_Rural_da_Amaz%C3%B4nia-2E7D32?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/INPE-Instituto_Nacional_de_Pesquisas_Espaciais-1565C0?style=for-the-badge" />
 </p>
 
 ---
 
 ### 🔭 Sobre mim
 
-- 🎓 <p>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Logo_Ufra.png" width="50">
-</p> Cursando Engenharia Cartográfica e de Agrimensura e Análise e Desenvolvimento de Sistemas
+- 🎓 Cursando Engenharia Cartográfica e de Agrimensura e Análise e Desenvolvimento de Sistemas
 - 🗺️ Trabalho com geoinformação, análise espacial e mapeamento
 - 🤖 Aplico IA e visão computacional a problemas ambientais e de saúde pública
 - 📍 Belém, Pará, Brasil
