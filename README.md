@@ -18,7 +18,7 @@
 
 ### 🔭 Sobre mim
 
-- 🎓 <p align="center">
+- 🎓 <p>
   <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Logo_Ufra.png" width="50">
 </p> Cursando Engenharia Cartográfica e de Agrimensura e Análise e Desenvolvimento de Sistemas
 - 🗺️ Trabalho com geoinformação, análise espacial e mapeamento
